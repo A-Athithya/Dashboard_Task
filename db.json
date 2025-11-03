@@ -1,0 +1,60 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 70000,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 2,
+      "name": "Phone",
+      "price": 35000,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 3,
+      "name": "Shoes",
+      "price": 2500,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 4,
+      "name": "Watch",
+      "price": 4000,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=60"
+    },
+   {
+      "id": 5,
+      "name": "Headphones",
+      "price": 3000,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1614149162883-504ce4d13909?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 6,
+      "name": "Backpack",
+      "price": 1500,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 7,
+      "name": "Tablet",
+      "price": 25000,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 8,
+      "name": "Sunglasses",
+      "price": 1200,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=500&q=60"
+    }
+  ]
+}
